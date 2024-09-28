@@ -1,4 +1,4 @@
 # Inicio
-## Algoritmos
+## [Algoritmos]()
 - Cuadrados Medios
 - Productos Medios
