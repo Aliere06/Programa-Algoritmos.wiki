@@ -1,4 +1,4 @@
-[< Algoritmos]()
+[< Algoritmos](./Algoritmos)
 ### Descripción
 Agregar descripción aquí
 
