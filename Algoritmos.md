@@ -1,6 +1,6 @@
 Algoritmos incluidos en el programa:
 
-- **[Cuadrados Medios](../Cuadrados-Medios)**
+- **[Cuadrados Medios](../../Cuadrados-Medios)**
 - **Productos Medios**
 - **Multiplicador Constante**
 - **Lineal**
