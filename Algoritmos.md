@@ -1,9 +1,9 @@
 Algoritmos incluidos en el programa:
 
 - **[Cuadrados Medios](./Cuadrados-Medios)**
-- **Productos Medios**
-- **Multiplicador Constante**
-- **Lineal**
-- **Congruencial Multiplicativo**
-- **Congruencial Aditivo**
-- **Congruenciales no Lineales**
+- **[Productos Medios](./Productos-Medios)**
+- **[Multiplicador Constante](./Multiplicador-Constante)**
+- **[Lineal](./Lineal)**
+- **[Congruencial Multiplicativo](./Congruencial-Multiplicativo)**
+- **[Congruencial Aditivo](./Congruencial-Aditivo)**
+- **[Congruenciales no Lineales](./Congruenciales-no-Lineales)**
