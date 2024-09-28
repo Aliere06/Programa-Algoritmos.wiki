@@ -1,4 +1,4 @@
-El programa incluye demostraciones de los siguientes algoritmos:
+## Algoritmos
 
 - **Cuadrados Medios**
 - **Productos Medios**
