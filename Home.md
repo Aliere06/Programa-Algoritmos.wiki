@@ -1,1 +1,2 @@
-Welcome to the Programa-Algoritmos wiki!
+# Algoritmos
+## Cuadrados Medios
