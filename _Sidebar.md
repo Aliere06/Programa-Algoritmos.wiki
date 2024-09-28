@@ -1,0 +1,3 @@
+# Inicio
+## Algoritmos
+### Cuadrados Medios
