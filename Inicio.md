@@ -1,6 +1,6 @@
 ## Algoritmos
 
-- **Cuadrados Medios**
+- **[Cuadrados Medios](https://github.com/Aliere06/Programa-Algoritmos/wiki/Cuadrados-Medios)**
 - **Productos Medios**
 - **Multiplicador Constante**
 - **Lineal**
