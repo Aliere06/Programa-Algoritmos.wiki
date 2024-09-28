@@ -1,4 +1,4 @@
 ## Índice
-- Algoritmos
-- Diagrama de Clases
-- Stack de Desarrollo
+- [Algoritmos](./Algoritmos)
+- ~~Diagrama de Clases~~
+- ~~Stack de Desarrollo~~
