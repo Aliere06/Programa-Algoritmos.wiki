@@ -1,19 +1,15 @@
 [< Algoritmos](./Algoritmos)
 
 ### Descripción
-Prueba de edición
-
+El algoritmo de multiplicador constante es una técnica utilizada en sistemas digitales, especialmente en el diseño de hardware y en el procesamiento de señales, para realizar multiplicaciones de un número por una constante de manera eficiente. Este método es particularmente útil en aplicaciones donde las multiplicaciones por constantes son frecuentes, como en filtros digitales o en gráficos por computadora.
 ### Fórmula
-Agregar formula en formato "LaTeX" entre los signos '\$\$'
 $$
-A = Formula
+Para multiplicar un número x por una constante k, la constante se puede descomponer en potencias de dos. La fórmula general es:
+
+y=k⋅x
 $$
 
 ### Ejemplo
-Agregar el ejemplo visto en clase en la tabla
-|   Columna 1   |   Columna 2   |   Columna 3   |
-|---------------|---------------|---------------|
-| Fila 1, Col 1 | Fila 1, Col 2 | Fila 1, Col 3 |
-| Fila 2, Col 1 | Fila 2, Col 2 | Fila 2, Col 3 |
+![Captura de pantalla 2024-10-12 180942](https://github.com/user-attachments/assets/070e6179-0f91-407f-ab1c-6444090f625b)
 
 [^ Arriba](#descripción)
