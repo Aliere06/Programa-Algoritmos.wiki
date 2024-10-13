@@ -14,7 +14,7 @@ los generadores no lineales juegan un papel crucial.
 
 
 ### Fórmula
-![imagen_2024-10-12_180111329](https://github.com/user-attachments/assets/289afcdd-9f78-471e-81c1-6153f4afa0d7)
+       ![imagen_2024-10-12_180111329](https://github.com/user-attachments/assets/289afcdd-9f78-471e-81c1-6153f4afa0d7)
 ![imagen_2024-10-12_180219102](https://github.com/user-attachments/assets/96bfa7fb-98f8-4b63-b411-2d1d987b1575)
 
 
