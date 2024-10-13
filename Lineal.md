@@ -1,19 +1,13 @@
 [< Algoritmos](./Algoritmos)
 
 ### Descripción
-Agregar descripción aquí
-
+un algoritmo lineal se refiere a un procedimiento que tiene un comportamiento proporcional al tamaño de los datos o variables que se simulan. Este tipo de algoritmo es importante porque permite realizar simulaciones eficientes en términos de tiempo de ejecución, ya que su complejidad es O(n). Este tipo de algoritmo es importante porque permite realizar simulaciones eficientes en términos de tiempo de ejecución, ya que su complejidad es O(n).
 ### Fórmula
-Agregar formula en formato "LaTeX" entre los signos '\$\$'
-$$
-A = Formula
-$$
+La fórmula general de un algoritmo lineal se puede representar como:
+
+f(n)=c⋅n+bf(n) = c \cdot n + bf(n)=c⋅n+b
+
+
 
 ### Ejemplo
-Agregar el ejemplo visto en clase en la tabla
-|   Columna 1   |   Columna 2   |   Columna 3   |
-|---------------|---------------|---------------|
-| Fila 1, Col 1 | Fila 1, Col 2 | Fila 1, Col 3 |
-| Fila 2, Col 1 | Fila 2, Col 2 | Fila 2, Col 3 |
-
-[^ Arriba](#descripción)
+![image](https://github.com/user-attachments/assets/a20e5e61-4180-4366-bc66-e1b4adf06c71)
