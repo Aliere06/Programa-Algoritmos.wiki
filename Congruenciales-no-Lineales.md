@@ -2,13 +2,14 @@
 
 ### Descripción
 
-Superar las limitaciones de los algoritmos
-congruenciales lineales (ACL), como los ciclos
-cortos y predecibles, que generan secuencias
-repetitivas con una calidad de aleatoriedad
-limitada. En muchas aplicaciones, como la
-criptografía y las simulaciones científicas, la
-imprevisibilidad es fundamental, y aquí es donde
+Los algoritmos no lineales emplean funciones más complejas (no lineales) para
+generar secuencias que sean menos predecibles y más adecuadas para aplicaciones 
+que requieren alta aleatoriedad.
+
+Su principal objetivo es superar las limitaciones de los algoritmos congruenciales 
+lineales (ACL), como los ciclos cortos y predecibles, que generan secuencias repetitivas 
+con una calidad de aleatoriedad limitada. En muchas aplicaciones, como la criptografía 
+y las simulaciones científicas, la imprevisibilidad es fundamental, y aquí es donde
 los generadores no lineales juegan un papel crucial.
 
 
