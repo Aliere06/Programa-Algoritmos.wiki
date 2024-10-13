@@ -1,7 +1,7 @@
 [< Algoritmos](./Algoritmos)
 
 ### Descripción
-Agregar descripción aquí
+Prueba de edición
 
 ### Fórmula
 Agregar formula en formato "LaTeX" entre los signos '\$\$'
