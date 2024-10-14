@@ -5,8 +5,9 @@ un algoritmo lineal se refiere a un procedimiento que tiene un comportamiento pr
 ### Fórmula
 La fórmula general de un algoritmo lineal se puede representar como:
 
-f(n)=c⋅n+bf(n) = c \cdot n + bf(n)=c⋅n+b
-
+$$
+f(n)=c⋅n+b
+$$
 
 
 ### Ejemplo
